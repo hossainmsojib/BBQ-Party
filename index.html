@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>BBQ Party Planner</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <h1>BBQ Party Planner</h1>
+
+  <div class="form-container">
+    <input type="text" id="guestName" placeholder="Guest Name">
+    <input type="text" id="itemName" placeholder="Item">
+    <input type="number" id="itemCost" placeholder="Cost (৳)">
+    <select id="paidStatus">
+      <option value="No">Not Paid</option>
+      <option value="Yes">Paid</option>
+    </select>
+    <button onclick="addEntry()">Add Entry</button>
+  </div>
+
+  <table id="partyTable">
+    <tr>
+      <th>Guest Name</th>
+      <th>Item</th>
+      <th>Cost (৳)</th>
+      <th>Paid?</th>
+      <th>Amount Owed (৳)</th>
+      <th>Action</th>
+    </tr>
+  </table>
+
+  <div class="totals">
+    <p>Total Cost: <span id="totalCost">0</span> ৳</p>
+    <p>Number of Guests: <span id="numGuests">0</span></p>
+    <p>Cost per Person: <span id="costPerPerson">0</span> ৳</p>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
